@@ -660,10 +660,10 @@
   }
 
   /* ---------------------------------------------------------
-     8 · Countdown  ·  24 Jan 2027, 12:05 PM IST
+     8 · Countdown  ·  betrothal: 16 Jan 2027, 11:00 AM IST
      --------------------------------------------------------- */
   (function countdown() {
-    var target = new Date('2027-01-24T12:05:00+05:30').getTime();
+    var target = new Date('2027-01-16T11:00:00+05:30').getTime();
     var d = document.getElementById('cdD'),
         h = document.getElementById('cdH'),
         m = document.getElementById('cdM'),
@@ -679,7 +679,7 @@
         var married = document.getElementById('cdMarried');
         if (box && married) {
           box.classList.add('is-married');
-          box.setAttribute('aria-label', 'Just Married');
+          box.setAttribute('aria-label', 'Just Betrothed');
           married.hidden = false;
         }
         clearInterval(timer);

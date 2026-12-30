@@ -21,3 +21,9 @@ Replace these files, keeping the names, then change `?v=1` to `?v=2` for them in
 ## Notes
 - **RSVP:** disabled, as in the reference.
 - **Music:** `music.mp3` was carried over — confirm you are licensed to use it.
+
+## Betrothal version
+The wedding timeline entry, venue card and fact tiles are commented out in `index.html`
+(search for `WEDDING (hidden`). Dates, countdown (`js/main.js`), page titles and the preview image
+show the betrothal. The opening video and invitation card are the betrothal ones. Restoring the wedding also needs the
+wedding video and card.
