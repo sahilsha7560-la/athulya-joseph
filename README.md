@@ -6,7 +6,7 @@ Static site (HTML/CSS/JS, no build step). Deploys to Vercel as-is.
 - **Holy Matrimony:** Sunday, 24 January 2027, 12:05 PM IST — Infant Jesus Parish Church, Thalore, Thrissur.
 
 ## Deployment URL
-The canonical / Open Graph / Twitter tags use `https://athulya-joseph-ten.vercel.app`.
+The canonical / Open Graph / Twitter tags use `https://athulyapaul-josephraphael.vercel.app`.
 To change it, run `node set-site-url.js https://your-domain.com`, then redeploy.
 
 ## Add the photographs
